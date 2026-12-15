@@ -7,7 +7,7 @@
     "jsr:@std/path@^1.1.6": "1.1.6",
     "jsr:@std/streams@^1.1.2": "1.1.2",
     "jsr:@std/yaml@^1.2.0": "1.2.0",
-    "npm:undici@^8.12.3": "8.12.3"
+    "npm:undici@^8.14.0": "8.14.0"
   },
   "jsr": {
     "@cloudydeno/socket-fetch@0.2.1": {
@@ -36,8 +36,8 @@
     }
   },
   "npm": {
-    "undici@8.12.3": {
-      "integrity": "sha512-+fdndUTwBP86cVjihTp21hZHo7d6oj1c/47XPA3lL8mM0XHs+C4EkcjmgRsFnFk2f/UONGDy9ItBItmXsLOQHw=="
+    "undici@8.14.0": {
+      "integrity": "sha512-MqM6wqORYo0jb1WFUwFKZTFWFz6VeBMPj9op5Hq+RvlrQjISQCyLEfx5+/iqOLWC/LL1HliJ5t0NP1BgYpXeVQ=="
     }
   },
   "workspace": {
@@ -45,7 +45,7 @@
       "jsr:@std/path@^1.1.6",
       "jsr:@std/streams@^1.1.2",
       "jsr:@std/yaml@^1.2.0",
-      "npm:undici@^8.12.3"
+      "npm:undici@^8.14.0"
     ]
   }
 }
